@@ -21,9 +21,9 @@ baixado_em: 2026-10-15
 LEI Nº 799/2026
 LEI Nº 799/2026
 
-―Dispõe sobre as diretrizes orçamentárias para a
+“Dispõe sobre as diretrizes orçamentárias para a
 elaboração e execução do orçamento para o exercício
-financeiro de 2027 e dá outras providências.‖
+financeiro de 2027 e dá outras providências.”
 JOSÉ SEVERINO DA SILVA, Prefeito Municipal de Japaratinga,
 Estado de Alagoas, no uso de suas atribuições legais e constitucionais
 faz saber que a Câmara Municipal de Japaratinga aprovou e eu
@@ -264,7 +264,7 @@ mecanismos de vedação previstos pelos incisos I a X do artigo 167-A
 da Constituição Federal.
 Parágrafo único. Apurado que a despesa corrente supera 90%
 (noventa por cento) da receita corrente sem exceder 95% (noventa e
-cinco por cento), as medidas previstas no ―caput‖ deste artigo poderão
+cinco por cento), as medidas previstas no “caput” deste artigo poderão
 ser, no todo ou em parte, implementadas, com vigência imediata.
 Art. 37. Os projetos de lei que implicarem aumento de despesas com
 pessoal e encargos, inclusive os que alteram e criam carreiras, cargos
@@ -380,7 +380,7 @@ Legislativo.
 ESTADO DE ALAGOAS
 PREFEITURA MUNICIPAL DE JAPARATINGA
 GABINETE DO PREFEITO
-Art. 49. Em cumprimento ao disposto no caput e na alínea ―e‖ do
+Art. 49. Em cumprimento ao disposto no caput e na alínea “e” do
 inciso I do caput do art. 4º da Lei Complementar Federal nº 101, de
 2000, a alocação dos recursos na Lei Orçamentária será feita de forma
 a proporcionar o controle de custos das ações e a avaliação dos
